@@ -1,4 +1,4 @@
-package com.tasklist.project.tasks.Enums;
+package com.tasklist.project.Tasks.Enums;
 
 public enum Dificulty {
     EASY("Will be ready in some minutes"),
