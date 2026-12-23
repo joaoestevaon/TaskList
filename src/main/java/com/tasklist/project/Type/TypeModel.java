@@ -20,7 +20,7 @@ import lombok.Setter;
 @NoArgsConstructor
 @Getter
 @Setter
-public class Type {
+public class TypeModel {
 
     @Column(name = "type_id")
     private Long id;
