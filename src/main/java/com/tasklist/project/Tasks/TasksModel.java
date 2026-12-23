@@ -10,7 +10,7 @@ import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 
 import com.tasklist.project.Tasks.Enums.Dificulty;
-import com.tasklist.project.Type.Type;
+import com.tasklist.project.Type.TypeModel;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -47,5 +47,5 @@ public class TasksModel {
 
     @ManyToOne
     @JoinColumn(name = "type_id")
-    private Type type;
+    private TypeModel type;
 }

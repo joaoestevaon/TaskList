@@ -22,12 +22,12 @@ import lombok.Setter;
 @Setter
 public class TypeModel {
 
-    @Column(name = "type_id")
+    @Column(name = "id")
     private Long id;
 
     @Column(name = "name")
     private String name;
 
-    @OneToMany
+    @OneToMany(mappedBy = "types")
     private List<TasksModel> tasks;
 }
